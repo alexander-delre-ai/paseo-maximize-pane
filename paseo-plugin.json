@@ -1,0 +1,8 @@
+{
+  "id": "paseo-maximize-pane",
+  "name": "Maximize pane shortcut",
+  "description": "A configurable desktop/web keyboard shortcut for Paseo's Maximize and Restore pane controls.",
+  "requirements": {
+    "paseo": ">=0.16.2"
+  }
+}

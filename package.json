@@ -1,0 +1,36 @@
+{
+  "name": "paseo-maximize-pane",
+  "version": "0.1.0",
+  "description": "A configurable desktop/web keyboard shortcut for Paseo's Maximize and Restore pane controls.",
+  "license": "MIT",
+  "author": "alexander-delre-ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexander-delre-ai/paseo-maximize-pane.git"
+  },
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "keyboard-shortcut",
+    "maximize-pane"
+  ],
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "LICENSE",
+    "index.client.tsx",
+    "client/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.16.2",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}
